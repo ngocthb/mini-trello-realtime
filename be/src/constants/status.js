@@ -1,0 +1,21 @@
+const PENDING = "PENDING";
+const ACCEPTED = "ACCEPTED";
+const REJECTED = "REJECTED";
+
+const TO_DO = "TO_DO";
+const COMPLETE = "COMPLETE";
+const IN_PROGRESS = "IN_PROGRESS";
+
+const INVITED = "INVITED";
+const TASK_ASSIGNED = "TASK_ASSIGNED";
+
+module.exports = {
+  PENDING,
+  ACCEPTED,
+  REJECTED,
+  COMPLETE,
+  IN_PROGRESS,
+  TO_DO,
+  INVITED,
+  TASK_ASSIGNED,
+};
